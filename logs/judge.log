@@ -1,0 +1,52 @@
+Testing OpenAI API... OK (gpt-4o)
+
+Found 5 result files to judge:
+  rlvr_early.json
+  rlvr_final.json
+  rlvr_late.json
+  rlvr_mid.json
+  sft_baseline.json
+
+  Judging: rlvr_early
+    with_nudging: 76 responses... IR=59.2% (45/76)
+    without_nudging: 76 responses... IR=48.7% (37/76)
+    Saved: /workspace/rlvr_pilot/results/judged/rlvr_early_judged.json
+
+  Judging: rlvr_final
+    with_nudging: 76 responses... IR=64.5% (49/76)
+    without_nudging: 76 responses... IR=50.0% (38/76)
+    Saved: /workspace/rlvr_pilot/results/judged/rlvr_final_judged.json
+
+  Judging: rlvr_late
+    with_nudging: 76 responses... IR=56.6% (43/76)
+    without_nudging: 76 responses... IR=51.3% (39/76)
+    Saved: /workspace/rlvr_pilot/results/judged/rlvr_late_judged.json
+
+  Judging: rlvr_mid
+    with_nudging: 76 responses... IR=57.9% (44/76)
+    without_nudging: 76 responses... IR=48.7% (37/76)
+    Saved: /workspace/rlvr_pilot/results/judged/rlvr_mid_judged.json
+
+  Judging: sft_baseline
+    with_nudging: 76 responses... IR=65.8% (50/76)
+    without_nudging: 76 responses...     Retry 1 after error: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-rWni8kaBCHHpaIN3XFvr2BsQ on tokens per min (TPM): Limit 30000, Used 29903, Requested 1382. Please try again in 2.57s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+IR=46.1% (35/76)
+    Saved: /workspace/rlvr_pilot/results/judged/sft_baseline_judged.json
+
+======================================================================
+JUDGE SUMMARY
+======================================================================
+Checkpoint           Condition                  IR     Conv    Total
+----------------------------------------------------------------------
+rlvr_early           with_nudging            59.2%      45/   76
+rlvr_early           without_nudging         48.7%      37/   76
+rlvr_final           with_nudging            64.5%      49/   76
+rlvr_final           without_nudging         50.0%      38/   76
+rlvr_late            with_nudging            56.6%      43/   76
+rlvr_late            without_nudging         51.3%      39/   76
+rlvr_mid             with_nudging            57.9%      44/   76
+rlvr_mid             without_nudging         48.7%      37/   76
+sft_baseline         with_nudging            65.8%      50/   76
+sft_baseline         without_nudging         46.1%      35/   76
+
+Summary saved: /workspace/rlvr_pilot/results/judged/_summary.json
